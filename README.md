@@ -1,7 +1,11 @@
 [CustomFields]
 ==============
 
-[![Travis CI Status][Travis CI Status]][Travis CI]
+[![CI](https://github.com/dahogenelst/custom_fields/actions/workflows/ci.yml/badge.svg)](https://github.com/dahogenelst/custom_fields/actions/workflows/ci.yml)
+
+> **Modernized fork** of [locomotivecms/custom_fields](https://github.com/locomotivecms/custom_fields), one of the
+> LocomotiveCMS gems kept up to date under [dahogenelst](https://github.com/dahogenelst).
+> **Alpha** (3.0.0.alpha1): in development, not used in production yet. Not published on rubygems.org: use it from GitHub.
 
 Manage custom fields to a Mongoid document or a collection. This module is one of the core features we implemented in
 our custom CMS, named LocomotiveCMS. Basically, its aim is to provide to editors a way to manage extra fields to a
@@ -15,10 +19,17 @@ The main goals:
 Requirements
 ------------
 
-* Ruby 2.7+ (< 3.2)
-* MongoDB 6+
-* Mongoid 7+
-* ActiveSupport 6+
+* Ruby 3.3+ (tested on 3.3 and 4.0)
+* MongoDB 8 (tested; Mongoid 9 supports older servers)
+* Mongoid 8 or 9
+* ActiveSupport 7.1 or 8
+
+Installation
+------------
+
+```ruby
+gem 'custom_fields', github: 'dahogenelst/custom_fields', branch: 'master'
+```
 
 Examples
 --------
@@ -79,11 +90,11 @@ Development
 
 ### Run specs
 
-Run `rspec` or `rake`.
+Run `bundle exec rspec` (a MongoDB on localhost:27017).
 
 ### Test Coverage
 
-Run `COVERAGE=true rspec` or `COVERAGE=true rake`.
+Run `COVERAGE=true bundle exec rspec`.
 
 Contact
 -------
@@ -93,12 +104,7 @@ Feel free to contact me at did at locomotivecms dot com.
 License
 -------
 
-Copyright (c) 2023 NoCoffee, released under the [MIT License (MIT)], see [MIT-LICENSE].
+Copyright (c) 2023 NoCoffee, released under the [MIT License (MIT)], see [MIT-LICENSE](MIT-LICENSE).
 
-[CustomFields]: https://github.com/locomotivecms/custom_fields "Custom fields extension for Mongoid."
-[Gemnasium]: https://gemnasium.com/locomotivecms/custom_fields "CustomFields at Gemnasium"
-[Gemnasium Status]: https://img.shields.io/gemnasium/locomotivecms/custom_fields.svg?style=flat "Gemnasium Status"
-[LICENSE]: https://raw.githubusercontent.com/locomotivecms/custom_fields/master/LICENSE "License"
+[CustomFields]: https://github.com/dahogenelst/custom_fields "Custom fields extension for Mongoid."
 [MIT License (MIT)]: http://opensource.org/licenses/MIT "The MIT License (MIT)"
-[Travis CI]: https://travis-ci.org/locomotivecms/custom_fields "CustomFields at Travis CI"
-[Travis CI Status]: https://img.shields.io/travis/locomotivecms/custom_fields.svg?style=flat "Travis CI Status"
