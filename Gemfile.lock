@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    custom_fields (2.14.0.alpha1)
+    custom_fields (3.0.0.alpha1)
       activesupport (>= 7.1, < 9)
       bcrypt (~> 3.1)
       carrierwave (~> 3.1)
