@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.description = 'Manage custom fields to a Mongoid document or a collection. This module is one of the core features we implemented in our custom CMS, named LocomotiveCMS.'
   spec.author      = 'Didier Lafforgue'
   spec.email       = 'didier@nocoffee.fr'
-  spec.homepage    = 'https://github.com/locomotivecms/custom_fields'
+  spec.homepage    = 'https://github.com/dahogenelst/custom_fields'
   spec.license     = 'MIT'
 
   spec.files = Dir[
