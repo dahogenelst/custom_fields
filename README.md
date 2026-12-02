@@ -28,7 +28,7 @@ Installation
 ------------
 
 ```ruby
-gem 'custom_fields', github: 'dahogenelst/custom_fields', branch: 'master'
+gem 'custom_fields', github: 'dahogenelst/custom_fields', tag: 'v3.0.0.alpha1'
 ```
 
 Examples
