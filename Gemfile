@@ -16,7 +16,7 @@ gem 'base64'
 
 group :test do
   gem 'simplecov', require: false
-  gem 'mocha', '~> 3.1'
+  gem 'mocha', '~> 4.0'
   gem 'rspec', '~> 3.13'
   gem 'rspec-its', '~> 2.0'
 end
